@@ -16,7 +16,7 @@ and the per-paper metadata.
 | `outputs/reported_values.csv` | every value the paper or the response reports: `section, table_id, row, column, value, source_file` |
 | `outputs/items/` | five item-level files, kept only where the item list is itself the claim |
 | `scripts/setup.sh` | create the environment and install the pinned dependencies |
-| `scripts/reproduce.sh` | `reproduce.sh <section>|all`, and `<section> --show-gpu` to print the GPU stages |
+| `scripts/reproduce.sh` | run one paper section or all of them, see Reproduce below |
 | `data/scizoom_metadata.csv` | one row per paper: split, contribution source, accept/reject |
 | `docs/` | `TABLE_INDEX.md`, the protocol as actually run, and the condition table |
 | `docs/TABLE_INDEX.md` | every table and figure, its script, and the rows of `reported_values.csv` that hold its values |
