@@ -1,0 +1,102 @@
+list,index,entry,n_tokens,match_rule
+formulaic,0,delves into,2,"case-insensitive substring count, no word boundary"
+formulaic,1,showcasing,1,"case-insensitive substring count, no word boundary"
+formulaic,2,underscores,1,"case-insensitive substring count, no word boundary"
+formulaic,3,leveraging,1,"case-insensitive substring count, no word boundary"
+formulaic,4,a testament to,3,"case-insensitive substring count, no word boundary"
+formulaic,5,a comprehensive,2,"case-insensitive substring count, no word boundary"
+formulaic,6,in summary,2,"case-insensitive substring count, no word boundary"
+formulaic,7,intricate,1,"case-insensitive substring count, no word boundary"
+formulaic,8,pivotal,1,"case-insensitive substring count, no word boundary"
+formulaic,9,noteworthy,1,"case-insensitive substring count, no word boundary"
+formulaic,10,groundbreaking,1,"case-insensitive substring count, no word boundary"
+formulaic,11,innovative,1,"case-insensitive substring count, no word boundary"
+formulaic,12,holistic,1,"case-insensitive substring count, no word boundary"
+formulaic,13,multifaceted,1,"case-insensitive substring count, no word boundary"
+formulaic,14,commendable,1,"case-insensitive substring count, no word boundary"
+formulaic,15,meticulous,1,"case-insensitive substring count, no word boundary"
+formulaic,16,notably,1,"case-insensitive substring count, no word boundary"
+formulaic,17,aligns with,2,"case-insensitive substring count, no word boundary"
+formulaic,18,tapestry,1,"case-insensitive substring count, no word boundary"
+formulaic,19,landscape,1,"case-insensitive substring count, no word boundary"
+formulaic,20,realm,1,"case-insensitive substring count, no word boundary"
+formulaic,21,encompasses,1,"case-insensitive substring count, no word boundary"
+formulaic,22,in light of,3,"case-insensitive substring count, no word boundary"
+formulaic,23,it is worth noting,4,"case-insensitive substring count, no word boundary"
+formulaic,24,in the context of,4,"case-insensitive substring count, no word boundary"
+formulaic,25,on the other hand,4,"case-insensitive substring count, no word boundary"
+formulaic,26,plays a crucial role,4,"case-insensitive substring count, no word boundary"
+formulaic,27,serves as a,3,"case-insensitive substring count, no word boundary"
+formulaic,28,shed light on,3,"case-insensitive substring count, no word boundary"
+formulaic,29,it is important to note,5,"case-insensitive substring count, no word boundary"
+formulaic,30,a wide range of,4,"case-insensitive substring count, no word boundary"
+formulaic,31,opens up new avenues,4,"case-insensitive substring count, no word boundary"
+formulaic,32,paving the way,3,"case-insensitive substring count, no word boundary"
+formulaic,33,offers valuable insights,3,"case-insensitive substring count, no word boundary"
+formulaic,34,nuanced,1,"case-insensitive substring count, no word boundary"
+hedging,0,may,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,1,might,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,2,could,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,3,would,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,4,should,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,5,possibly,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,6,perhaps,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,7,probably,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,8,likely,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,9,suggest,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,10,suggests,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,11,suggested,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,12,indicate,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,13,indicates,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,14,indicated,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,15,appear,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,16,appears,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,17,appeared,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,18,seem,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,19,seems,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,20,seemed,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,21,tend,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,22,tends,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,23,tended,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,24,approximately,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,25,roughly,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,26,about,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,27,somewhat,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,28,relatively,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,29,fairly,1,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,30,to some extent,3,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,31,in part,2,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,32,it is possible that,4,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,33,it seems that,3,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,34,it appears that,3,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+hedging,35,it is likely that,4,single word: \b<word>\b on lowercased text; multiword: case-insensitive substring count
+assertive,0,clearly,1,same as hedging
+assertive,1,obviously,1,same as hedging
+assertive,2,certainly,1,same as hedging
+assertive,3,definitely,1,same as hedging
+assertive,4,undoubtedly,1,same as hedging
+assertive,5,demonstrate,1,same as hedging
+assertive,6,demonstrates,1,same as hedging
+assertive,7,demonstrated,1,same as hedging
+assertive,8,prove,1,same as hedging
+assertive,9,proves,1,same as hedging
+assertive,10,proved,1,same as hedging
+assertive,11,proven,1,same as hedging
+assertive,12,establish,1,same as hedging
+assertive,13,establishes,1,same as hedging
+assertive,14,established,1,same as hedging
+assertive,15,confirm,1,same as hedging
+assertive,16,confirms,1,same as hedging
+assertive,17,confirmed,1,same as hedging
+assertive,18,show,1,same as hedging
+assertive,19,shows,1,same as hedging
+assertive,20,showed,1,same as hedging
+assertive,21,shown,1,same as hedging
+assertive,22,achieve,1,same as hedging
+assertive,23,achieves,1,same as hedging
+assertive,24,achieved,1,same as hedging
+assertive,25,outperform,1,same as hedging
+assertive,26,outperforms,1,same as hedging
+assertive,27,outperformed,1,same as hedging
+assertive,28,significantly,1,same as hedging
+assertive,29,substantially,1,same as hedging

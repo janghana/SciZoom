@@ -1,0 +1,61 @@
+id,venue,year,split,ref_found,appendix_found,cut_found,cut_at_frac,heading_matched,year_per1k_before_cut,year_per1k_after_cut,etal_per1k_before_cut,etal_per1k_after_cut,year_per1k_last_fifth,etal_per1k_last_fifth,context_200_chars_after_cut
+HzBfoUdjHt,ICLR,2025,train,True,True,True,0.4489,"REFERENCES Josh Achiam, Steven Adler, Sandhini Agarwal, Lam",2.29,31.71,0.0,12.2,6.5,4.87," REFERENCES Josh Achiam, Steven Adler, Sandhini Agarwal, Lama Ahmad, Ilge Akkaya, Florencia Leoni Aleman, Diogo Almeida, Janko Altenschmidt, Sam Altman, Shyamal Anadkat, et al. Gpt-4 technical report."
+uFpjPJMkv6,NeurIPS,2023,train,False,True,True,0.8107,Supplementary Experimental Results C.1 User Modeling Tasks,0.0,0.0,0.0,0.0,3.46,0.0," Supplementary Experimental Results C.1 User Modeling Tasks To verify the effectiveness of our model, we choose two representative issues in real-world user modeling scenarios. The first is user capab"
+KHfQKygNSc,EMNLP,2023,train,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.95,
+vYYIuJDTHq,ICML,2024,test,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.0,
+oAKe7MG9GM,ICML,2025,val,False,False,False,,,6.02,0.0,6.02,0.0,5.95,5.03,
+bBoetBIN2R,ICLR,2025,test,True,True,True,0.4464,"REFERENCES Huda Alamri, Vincent Cartillier, Abhishek Das, J",2.49,49.02,0.0,7.35,3.39,1.23," REFERENCES Huda Alamri, Vincent Cartillier, Abhishek Das, Jue Wang, Anoop Cherian, Irfan Essa, Dhruv Batra, Tim K Marks, Chiori Hori, Peter Anderson, et al. Audio visual scene-aware dialog. In Procee"
+lXE5lB6ppV,ICLR,2025,train,True,False,True,0.6333,"REFERENCES Josh Achiam, Steven Adler, Sandhini Agarwal, Lam",2.24,38.27,0.0,15.31,13.89,11.72," REFERENCES Josh Achiam, Steven Adler, Sandhini Agarwal, Lama Ahmad, Ilge Akkaya, Florencia Leoni Ale- man, Diogo Almeida, Janko Altenschmidt, Sam Altman, Shyamal Anadkat, et al. Gpt-4 technical repor"
+ZB8Du-E1KUz,NeurIPS,2021,train,False,False,False,,,56.37,0.0,2.45,0.0,41.73,2.32,
+BygXFkSYDH,ICLR,2020,train,True,False,True,0.3523,REFERENCES Ahmed M. Alaa and Mihaela van der Schaar. Attent,2.34,42.5,0.0,5.0,1.17,0.0," REFERENCES Ahmed M. Alaa and Mihaela van der Schaar. Attentive state-space modeling of disease progression. In 2019 Conference on Neural Information Processing Systems, 2019. Sanjeev Arora, Rong Ge, "
+H01CJWHAmw,ICML,2023,train,False,False,False,,,1.59,0.0,0.0,0.0,4.16,0.69,
+SlxH2AbBBC2,NeurIPS,2021,test,False,False,False,,,4.13,0.0,0.0,0.0,21.82,0.0,
+nq5bt0mRTC,ICML,2025,train,False,False,False,,,1.97,0.0,1.97,0.0,2.34,3.12,
+5RUM1aIdok,ICLR,2025,train,True,False,True,0.4261,"REFERENCES Qwen2 technical report. 2024. Jinheon Baek, Suja",2.36,39.8,0.0,4.98,4.41,1.47," REFERENCES Qwen2 technical report. 2024. Jinheon Baek, Sujay Kumar Jauhar, Silviu Cucerzan, and Sung Ju Hwang. Researchagent: Iterative research idea generation over scientific literature with large "
+bGo0A4bJBc,NeurIPS,2022,train,False,False,False,,,4.14,0.0,0.0,0.0,25.64,2.08,
+PCQyUvAmKs,NeurIPS,2022,val,False,False,False,,,6.2,0.0,0.0,0.0,33.85,0.0,
+SJxIm0VtwH,ICLR,2020,train,True,False,True,0.5059,"REFERENCES Martin Arjovsky, Soumith Chintala, and L´eon Bot",10.94,46.88,10.94,0.0,3.5,1.05," REFERENCES Martin Arjovsky, Soumith Chintala, and L´eon Bottou. Wasserstein gan. arXiv preprint arXiv:1701.07875, 2017. Wa¨ıss Azizian, Ioannis Mitliagkas, Simon Lacoste-Julien, and Gauthier Gidel. A"
+G1jmxFOtY_,NeurIPS,2021,train,False,False,False,,,41.46,0.0,2.44,0.0,43.48,2.25,
+TuvDxubEfE,ICML,2025,train,False,False,False,,,0.0,0.0,0.0,0.0,0.62,0.0,
+4IzEmHLono,ICML,2023,train,False,False,False,,,20.49,0.0,2.05,0.0,5.93,0.46,
+f7KxfUrRSb,ICLR,2025,train,True,False,True,0.4364,"REFERENCES Mohammad Gheshlaghi Azar, Zhaohan Daniel Guo, Bi",9.17,29.27,13.76,9.76,3.89,0.6," REFERENCES Mohammad Gheshlaghi Azar, Zhaohan Daniel Guo, Bilal Piot, Remi Munos, Mark Rowland, Michal Valko, and Daniele Calandriello. A general theoretical paradigm to understand learn- ing from hum"
+Glcsog6zOe,ICLR,2024,train,True,False,True,0.4314,"REFERENCES Michael Ahn, Anthony Brohan, Noah Brown, Yevgen",24.39,28.57,28.82,0.0,2.36,0.0," REFERENCES Michael Ahn, Anthony Brohan, Noah Brown, Yevgen Chebotar, Omar Cortes, Byron David, Chelsea Finn, Chuyuan Fu, Keerthana Gopalakrishnan, Karol Hausman, Alex Herzog, Daniel Ho, Jasmine Hsu, "
+wWnsoLhHwt,ICLR,2025,train,True,True,True,0.543,"REFERENCES Cem Anil, Esin Durmus, Nina Rimsky, Mrinank Shar",8.15,44.82,6.11,8.4,4.45,0.0," REFERENCES Cem Anil, Esin Durmus, Nina Rimsky, Mrinank Sharma, Joe Benton, Sandipan Kundu, Joshua Batson, Meg Tong, Jesse Mu, Daniel J Ford, Francesco Mosconi, Rajashree Agrawal, Rylan Schaeffer, Nao"
+EFgzhSJYIj6,ICLR,2022,train,True,True,True,0.426,"REFERENCES Alekh Agarwal, Ofer Dekel, and Lin Xiao. Optimal",21.19,62.18,16.95,0.0,11.26,8.63," REFERENCES Alekh Agarwal, Ofer Dekel, and Lin Xiao. Optimal algorithms for online convex optimization with multi-point bandit feedback. In Adam Tauman Kalai and Mehryar Mohri (eds.), COLT 2010 - The "
+ys6L_NWchCp,NeurIPS,2021,train,False,False,False,,,12.58,0.0,0.0,0.0,36.89,0.0,
+Yx8Sw2H5Q7,NeurIPS,2023,train,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.0,
+lgNx56yZh8a,ICLR,2021,train,True,False,True,0.4222,REFERENCES James H. Albert and Siddhartha Chib. Bayesian an,2.27,40.3,0.0,0.0,5.57,2.78," REFERENCES James H. Albert and Siddhartha Chib. Bayesian analysis of binary and polychotomous response data. Journal of the American Statistical Association, 88(422):669–679, June 1993. Julian Besag."
+19MEprgUub,NeurIPS,2025,train,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.0,
+-ENYHCE8zBp,ICLR,2023,train,True,True,True,0.6123,"REFERENCES Saeed Amizadeh, Sergiy Matusevych, and Markus We",6.02,46.04,2.01,0.0,7.39,2.46," REFERENCES Saeed Amizadeh, Sergiy Matusevych, and Markus Weimer. Learning to solve circuit-sat: An un- supervised differentiable approach. In International Conference on Learning Representations, 201"
+nzjSvVZBIp,ICLR,2025,train,True,True,True,0.3166,"REFERENCES Philip Bachman, R Devon Hjelm, and William Buchw",17.98,51.02,15.73,0.0,11.0,7.16," REFERENCES Philip Bachman, R Devon Hjelm, and William Buchwalter. Learning representations by maximizing mutual information across views. Advances in neural information processing systems, 32, 2019. "
+zZ6TT254Np,ICLR,2025,train,True,False,True,0.7631,"REFERENCES AM Aertsen, GL Gerstein, MK Habib, and GwtcoPGK",2.19,34.57,0.0,0.0,35.37,2.95," REFERENCES AM Aertsen, GL Gerstein, MK Habib, and GwtcoPGK Palm. Dynamics of neuronal firing correla- tion: modulation of” effective connectivity”. Journal of neurophysiology, 61(5):900–917, 1989. Ju"
+dlQIh4mUtQ8,ICLR,2023,train,True,False,True,0.8725,REFERENCES D Richard Baughman and Yih An Liu. Neural networ,12.42,54.86,8.28,4.99,33.55,3.73," REFERENCES D Richard Baughman and Yih An Liu. Neural networks in bioprocessing and chemical engineering. Academic press, 2014. Christopher M. Bishop. Pattern Recognition and Machine Learning. Springe"
+EqFxIbGWRU,ICML,2024,train,False,False,False,,,0.0,0.0,0.0,0.0,5.84,0.45,
+ctmLBs8lITa,ICLR,2023,train,True,False,True,0.5659,"REFERENCES Torben G Andersen, Tim Bollerslev, Peter Christo",6.33,43.37,4.22,0.0,9.84,0.58," REFERENCES Torben G Andersen, Tim Bollerslev, Peter Christoffersen, and Francis X Diebold. Volatility fore- casting, 2005. Martin Arjovsky, Soumith Chintala, and L´eon Bottou. Wasserstein generative "
+7Lv8zHQWwS,NeurIPS,2024,train,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.62,
+uUWb5eawL9,NeurIPS,2025,train,False,False,False,,,2.12,0.0,0.0,0.0,0.35,0.35,
+Xv7rBttjWFT,NeurIPS,2021,train,False,False,False,,,0.0,0.0,0.0,0.0,31.75,1.59,
+t0PtZOlo3y,NeurIPS,2025,train,False,True,True,0.4032,Supplementary Material A Notation We summarize the notation,39.41,0.0,0.0,0.0,0.29,0.29, Supplementary Material A Notation We summarize the notation used in the main paper in Supplementary Table 4. B Theorem Proofs and Derivations This section provides detailed derivations and proofs for
+MumOAOs9HY,ICML,2025,train,False,False,False,,,0.0,0.0,0.0,0.0,2.27,2.72,
+27HNeESZQF,EMNLP,2023,train,False,False,False,,,0.0,0.0,0.0,0.0,17.22,0.72,
+qtQ9thon9fV,NeurIPS,2022,train,False,False,False,,,10.55,0.0,0.0,0.0,28.47,0.0,
+PnbCA4ylIc,NeurIPS,2023,train,False,False,False,,,17.41,0.0,9.95,0.0,20.69,6.03,
+uloenYmLCAo,NeurIPS,2022,train,False,False,False,,,8.2,0.0,4.1,0.0,30.99,3.23,
+oUf6lhK52B,NeurIPS,2025,train,False,False,False,,,0.0,0.0,0.0,0.0,0.76,0.0,
+13BJ5FYG8E,NeurIPS,2025,train,False,False,False,,,2.17,0.0,0.0,0.0,0.35,0.35,
+ifaAztwEHIN,ICLR,2023,val,True,True,True,0.4528,REFERENCES Taketo Akama. Controlling symbolic music generat,24.55,51.35,20.09,0.0,5.72,0.95," REFERENCES Taketo Akama. Controlling symbolic music generation based on concept learning from domain knowledge. In Arthur Flexer, Geoffroy Peeters, Juli´an Urbano, and Anja Volk (eds.), Proceedings o"
+wv6g8fWLX2q,ICLR,2022,train,True,False,True,0.4149,REFERENCES U.S. Census Bureau: county adjacency ﬁle record,2.35,49.32,0.0,2.74,9.55,3.89," REFERENCES U.S. Census Bureau: county adjacency ﬁle record layout. https://www.census. gov/programs-surveys/geography/technical-documentation/ records-layout/county-adjacency-record-layout.html, a. A"
+LiXD7mpjU0,ICML,2025,test,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.0,
+wmsw0bihpZF,NeurIPS,2022,test,False,False,False,,,4.2,0.0,0.0,0.0,29.11,0.68,
+MBJ46gd1CT,NeurIPS,2025,train,False,False,False,,,2.16,0.0,0.0,0.0,2.38,0.22,
+8271eFxojN,NeurIPS,2024,train,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.32,
+OwNoTs2r8e,ICLR,2025,train,True,False,True,0.8032,"REFERENCES Josh Achiam, Steven Adler, Sandhini Agarwal, Lam",2.15,38.55,0.0,4.82,15.93,2.84," REFERENCES Josh Achiam, Steven Adler, Sandhini Agarwal, Lama Ahmad, Ilge Akkaya, Florencia Leoni Ale- man, Diogo Almeida, Janko Altenschmidt, Sam Altman, Shyamal Anadkat, et al. Gpt-4 technical repor"
+IFNbElsnCi,EMNLP,2023,train,False,False,False,,,44.83,0.0,0.0,0.0,18.75,0.0,
+2m0g1wEafh,ICLR,2021,train,True,False,True,0.5287,REFERENCES Z. Allen-Zhu and Y. Li. What can ResNet learn ef,7.63,55.83,0.0,0.0,4.63,0.71," REFERENCES Z. Allen-Zhu and Y. Li. What can ResNet learn efﬁciently, going beyond kernels? In Advances in Neural Information Processing Systems 32, pp. 9017–9028. Curran Associates, Inc., 2019. Z. Al"
+cPZOyoDloxl,ICLR,2021,train,True,False,True,0.5989,REFERENCES Joshua Achiam and Shankar Sastry. Surprise-based,2.33,39.06,0.0,2.6,4.29,3.33," REFERENCES Joshua Achiam and Shankar Sastry. Surprise-based intrinsic motivation for deep reinforcement learning. CoRR, abs/1703.01732, 2017a. URL http://arxiv.org/abs/1703.01732. Joshua Achiam and S"
+2gtNa14V45,NeurIPS,2024,train,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.37,
+IqHeDe2lbl,ICLR,2025,train,True,True,True,0.6424,"REFERENCES Emily J. Allen, Ghislain St-Yves, Yihan Wu, Jess",2.26,42.78,0.0,0.0,10.68,2.97," REFERENCES Emily J. Allen, Ghislain St-Yves, Yihan Wu, Jesse L. Breedlove, Jacob S. Prince, Logan T. Dow- dle, Matthias Nau, Brad Caron, Franco Pestilli, Ian Charest, J. Benjamin Hutchinson, Thomas N"
+r1gdj2EKPB,ICLR,2020,val,True,True,True,0.7142,REFERENCES Yaroslav Bulatov. Not-mnist dataset. 2011. Arsla,7.39,39.7,0.0,2.48,13.66,5.46," REFERENCES Yaroslav Bulatov. Not-mnist dataset. 2011. Arslan Chaudhry, Marc’Aurelio Ranzato, Marcus Rohrbach, and Mohamed Elhoseiny. Efﬁcient lifelong learning with a-gem. In Proceedings of the Inter"
+Or1pDhbSag,NeurIPS,2025,val,False,False,False,,,0.0,0.0,0.0,0.0,0.0,0.0,
+uJinTwXfbs,NeurIPS,2025,train,False,True,True,0.4296,Appendices Contents A Background and Definitions 21 A.1 SCM,2.15,0.0,0.0,0.0,0.0,0.0, Appendices Contents A Background and Definitions 21 A.1 SCMs and Graphical Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21 A.2 L1: Bayesian Networks . . . . . . . . . . . . . . . 
+Xb3IXEBYuw,ICML,2024,train,False,False,False,,,7.72,0.0,7.72,0.0,2.74,2.44,
