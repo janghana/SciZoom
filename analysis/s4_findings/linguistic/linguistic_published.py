@@ -126,7 +126,7 @@ def main():
     print(f"Valid papers with abstracts: {len(records)}")
 
     print("\n" + "=" * 120)
-    print("표 B / 표 F — Per-venue Linguistic Breakdown (with sample sizes)")
+    print("Table B / Table F — Per-venue Linguistic Breakdown (with sample sizes)")
     print("=" * 120)
 
     venues = ['NeurIPS', 'ICLR', 'ICML', 'EMNLP']
@@ -213,7 +213,7 @@ def main():
     print(f"\nAssertive word frequency: Pre={assert_pre:.3f}, Post={assert_post:.3f}, Change={assert_change:+.1f}%")
 
     print("\n" + "=" * 100)
-    print("표 E — Mann-Whitney U Test 결과")
+    print("Table E — Mann-Whitney U Test results")
     print("=" * 100)
 
     pre_formulaic = [r['formulaic_freq'] for r in all_pre]
@@ -237,7 +237,7 @@ def main():
     print(f"{'Hedging freq.':<30} | {u_hedge:<18.0f} | {p_hedge:<15.3e} | {r_hedge:<15.4f}")
 
     print("\n" + "=" * 100)
-    print("표 E-2 — Per-venue Mann-Whitney U Test")
+    print("Table E-2 — Per-venue Mann-Whitney U Test")
     print("=" * 100)
     print(f"\n{'Venue':<10} | {'Metric':<20} | {'U':<18} | {'p-value':<15}")
     print("-" * 70)
