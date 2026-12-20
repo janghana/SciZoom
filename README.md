@@ -150,8 +150,7 @@ and year is in `outputs/reported_values.csv` under `section = s3_benchmark`.
 ### Splits
 
 8 : 1 : 1, stratified by venue and year, seed 20261009: train 35,956, validation 4,495,
-test 4,495. The `split` column of `data/scizoom_metadata.csv` is the split identifier, and
-the dataset carries the same `split` field on every row.
+test 4,495. The `split` column of `data/scizoom_metadata.csv` is the split identifier.
 
 ### Accept / reject
 
